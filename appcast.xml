@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/Gambi_dock-Share</link>
     <description>Mises à jour de Dock</description>
     <item>
+      <title>Version 1.1.0</title>
+      <description><![CDATA[
+<h3>Tes outils dans la barre de menu</h3>
+<p>- Minuteurs : plusieurs à la fois, pause, une minute de plus. - Collectif Cobalt : tâches du jour à cocher, ajout d'une tâche, alertes, et l'agenda du hub avec celui du Mac. - Plus : le reste de tes outils, et le choix des icônes de la barre.</p>
+      ]]></description>
+      <pubDate>Sun, 13 Dec 2026 23:26:16 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/gambidrissi-dev/Gambi_dock-Share/releases/download/v1.1.0/Dock-1.1.0.zip"
+                 sparkle:edSignature="cnRk3bikTWVsp73aoBrx49x7WGFX5rHYeku5T23Nh3Z1+qNxz1s1I/b500yIHjUkzL2426hIvLfwKt8nQFqsCQ=="
+                 length="3017134"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.0.0</title>
       <description><![CDATA[
 <h3>Zip au nom affiché, comme l'attend publier</h3>
